@@ -1,10 +1,10 @@
 {
-  "version": "v0.0.1-i001",
-  "releasedAt": "2026-12-24T08:41:10Z",
+  "version": "v0.0.1-i003",
+  "releasedAt": "2026-12-24T08:57:14Z",
   "checksums": {
-    "linux-amd64": "58f776ceb0a8f8f571f8ec1815ec337b4305bad45dc4a7aa66ac9e8f6a5369ec",
-    "linux-arm64": "9f963183f54056a433c99c717c311cf8f7b4a0987cf4e10e58b3f9199f7c998a",
-    "darwin-amd64": "49c16afa7e0cf5241eaad0ca9a7475b45cffd46213f7b5ff14119ae108b74d58",
-    "darwin-arm64": "1724f560b33351b17b31052616c466cd917c209239e47b82fe9d029162fc545c"
+    "linux-amd64": "c25baccf074e22fba1a4c1d23521ed895c27446ebd449806515c355d9e837b86",
+    "linux-arm64": "c6984217d4efe93e5c3b7fb92e95d0463306e53222e7baa684a846a91dbd9902",
+    "darwin-amd64": "449b51b05902c20de4f7026725a31d79b50ca677ad31c2614614e6675a03bcd3",
+    "darwin-arm64": "05f5d23410043dc7b49359389b393aa93bc9e57df24ca483ff7902a405ec6e9f"
   }
 }
