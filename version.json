@@ -1,0 +1,10 @@
+{
+  "version": "v0.0.1-i001",
+  "releasedAt": "2026-12-24T08:41:10Z",
+  "checksums": {
+    "linux-amd64": "58f776ceb0a8f8f571f8ec1815ec337b4305bad45dc4a7aa66ac9e8f6a5369ec",
+    "linux-arm64": "9f963183f54056a433c99c717c311cf8f7b4a0987cf4e10e58b3f9199f7c998a",
+    "darwin-amd64": "49c16afa7e0cf5241eaad0ca9a7475b45cffd46213f7b5ff14119ae108b74d58",
+    "darwin-arm64": "1724f560b33351b17b31052616c466cd917c209239e47b82fe9d029162fc545c"
+  }
+}
